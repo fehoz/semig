@@ -1,0 +1,8 @@
+header: {"alg":"HS256","typ":"JWT"}
+claims: {"sub":"user-1","role":"admin","password":"x"}
+
+HIGH   HMAC secret recovered: "changeme" (anyone can forge tokens)
+MEDIUM no numeric exp claim: the token never expires
+MEDIUM claim "password" looks sensitive; payloads are readable by anyone
+LOW    no iss claim
+LOW    no aud claim
